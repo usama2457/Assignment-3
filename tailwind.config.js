@@ -1,9 +1,12 @@
 /** Tailwind theme for Usama Ali's portfolio (UX220 Assignment 3).
- *  darkMode "media" = dark mode follows the visitor's browser/OS preference
- *  (prefers-color-scheme), so no toggle is needed.
+ *  Dark mode follows the visitor's browser/OS preference (prefers-color-scheme)
+ *  by default. The nav toggle adds .dark or .light to <html> to override it.
  */
 module.exports = {
-  darkMode: 'media',
+  darkMode: ['variant', [
+    '@media (prefers-color-scheme: dark) { &:not(.light *) }',
+    '&:is(.dark *)',
+  ]],
   content: ['./index.html'],
   theme: {
     extend: {

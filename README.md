@@ -5,7 +5,7 @@ A one-page portfolio built with AI help and Tailwind CSS, hosted on GitHub Pages
 ## What's here
 
 - `index.html`: the page. The nav links go to named fragments: `#work`, `#about`, `#skills`, `#contact`.
-- `tailwind.config.js`: custom theme (colours, Inter font). `darkMode: 'media'` makes the site follow the visitor's light or dark browser setting.
+- `tailwind.config.js`: custom theme (colours, Inter font). Dark mode follows the visitor's browser setting by default; the nav toggle overrides it and remembers the choice.
 - `src/input.css`: Tailwind source with the reusable component classes (buttons, chips, cards).
 - `assets/css/styles.css`: compiled Tailwind output. GitHub Pages serves this, so no build step is needed to view the site.
 - `assets/img/`: project illustrations.
