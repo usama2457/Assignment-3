@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { @apply bg-paper text-ink antialiased dark:bg-night dark:text-gray-100; }
+  section[id] { scroll-margin-top: 5rem; }
+}
+
+@layer components {
+  .eyebrow { @apply text-xs font-semibold uppercase tracking-[0.12em] text-brand-700 dark:text-brand-300; }
+  .chip { @apply inline-flex items-center rounded-full px-3 py-1 text-[13px] font-medium; }
+  .chip-soft { @apply chip bg-brand-100 text-brand-700 dark:bg-brand-950 dark:text-brand-300; }
+  .chip-tag { @apply chip bg-sand text-slate dark:bg-deep dark:text-gray-300; }
+  .chip-skill { @apply chip border border-line bg-white text-ink dark:border-edge dark:bg-panel dark:text-gray-100; }
+  .btn { @apply inline-flex items-center gap-2 rounded-[10px] px-6 py-3.5 text-base font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600; }
+  .btn-primary { @apply btn bg-brand-600 text-white hover:bg-brand-700; }
+  .btn-ghost { @apply btn border-[1.5px] border-line text-ink hover:border-brand-600 dark:border-edge dark:text-gray-100 dark:hover:border-brand-300; }
+  .nav-link { @apply rounded-md px-1 py-1 text-[15px] font-medium text-slate hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-600 dark:text-gray-400 dark:hover:text-white; }
+  .card { @apply flex flex-col overflow-hidden rounded-[20px] border border-line bg-white dark:border-edge dark:bg-panel; }
+  .case summary { @apply cursor-pointer list-none text-[15px] font-semibold text-brand-700 hover:underline dark:text-brand-300; }
+  .case summary::-webkit-details-marker { display: none; }
+  .case dt { @apply mt-4 text-sm font-semibold text-ink dark:text-gray-100; }
+  .case dd { @apply mt-1 text-[15px] leading-6 text-slate dark:text-gray-400; }
+}

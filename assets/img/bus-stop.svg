@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 600" role="img" aria-labelledby="t"><title id="t">Illustration of a high-contrast bus stop sign with tactile braille dots</title>
+<rect width="1168" height="600" fill="#14213D"/>
+<rect x="0" y="500" width="1168" height="100" fill="#0D1628"/>
+<rect x="570" y="300" width="28" height="220" fill="#9AA5B8"/>
+<g transform="translate(404 60)">
+<rect width="360" height="260" rx="22" fill="#FFD60A"/>
+<rect x="24" y="24" width="312" height="132" rx="14" fill="#111"/>
+<text x="180" y="122" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="96" font-weight="800" fill="#FFD60A">7</text>
+<text x="40" y="200" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="800" fill="#111">DOWNTOWN</text>
+<g fill="#111">
+<circle cx="48" cy="232" r="6"/><circle cx="48" cy="246" r="6" opacity=".25"/><circle cx="62" cy="232" r="6"/>
+<circle cx="92" cy="232" r="6"/><circle cx="92" cy="246" r="6"/><circle cx="106" cy="246" r="6"/>
+<circle cx="136" cy="232" r="6"/><circle cx="150" cy="232" r="6"/><circle cx="150" cy="246" r="6"/>
+<circle cx="180" cy="246" r="6"/><circle cx="194" cy="232" r="6"/><circle cx="194" cy="246" r="6"/>
+</g>
+<path d="M270 212 h40 l-14 -14 m14 14 l-14 14" stroke="#111" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g fill="#FFD60A" opacity=".9"><rect x="120" y="520" width="80" height="16" rx="8"/><rect x="240" y="520" width="80" height="16" rx="8"/><rect x="848" y="520" width="80" height="16" rx="8"/><rect x="968" y="520" width="80" height="16" rx="8"/></g>
+</svg>

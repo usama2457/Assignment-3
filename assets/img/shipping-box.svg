@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 600" role="img" aria-labelledby="t"><title id="t">Illustration of a redesigned cardboard shipping box with an easy-open tear strip</title>
+<rect width="1168" height="600" fill="#DCEFE0"/>
+<g transform="translate(584 310)">
+<path d="M0 -190 L250 -80 L0 30 L-250 -80 Z" fill="#E2B878"/>
+<path d="M-250 -80 L0 30 L0 250 L-250 140 Z" fill="#C9965A"/>
+<path d="M250 -80 L0 30 L0 250 L250 140 Z" fill="#B8844A"/>
+<path d="M-250 -10 L0 100 L250 -10" stroke="#2F6B3F" stroke-width="10" fill="none" stroke-dasharray="22 12"/>
+<path d="M-60 -136 L60 -84" stroke="#A3743F" stroke-width="10"/>
+<g transform="translate(120 140)" fill="none" stroke="#2F6B3F" stroke-width="9" stroke-linecap="round">
+<path d="M-30 0 a30 30 0 1 1 30 30"/><path d="M0 30 l-12 -10 m12 10 l-12 10"/>
+</g>
+<text x="-200" y="80" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700" fill="#5A3A17" transform="skewY(24)">PULL TO OPEN</text>
+</g>
+</svg>
