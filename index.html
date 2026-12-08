@@ -108,23 +108,43 @@
 
         <!-- Card 2 -->
         <article class="card">
-          <img src="assets/img/bus-stop.svg" alt="" class="aspect-[584/300] w-full object-cover" width="584" height="300">
+          <img src="assets/img/bus-card.jpg" alt="Two prototypes of a wrist-worn navigation device: a cardboard version on a wrist strap with a fingertip cap, and a soft yellow crocheted version" class="aspect-[584/300] w-full object-cover" width="584" height="300">
           <div class="flex flex-1 flex-col gap-3 p-7">
-            <ul class="flex flex-wrap gap-2" aria-label="Tags"><li class="chip-tag">Accessibility</li><li class="chip-tag">Critical making</li></ul>
-            <h3 class="text-2xl font-semibold">Tactile bus stop info</h3>
-            <p class="leading-relaxed text-slate dark:text-gray-400">High-contrast, tactile transit info so riders with low vision can find their route on their own.</p>
+            <ul class="flex flex-wrap gap-2" aria-label="Tags"><li class="chip-tag">Accessibility</li><li class="chip-tag">Wearable</li><li class="chip-tag">Group project</li></ul>
+            <h3 class="text-2xl font-semibold">Navigating Navigation</h3>
+            <p class="leading-relaxed text-slate dark:text-gray-400">A wrist-worn device that helps riders with visual impairments use the bus. It reads signs with a camera and lidar sensor and turns the text into braille on the fingertip.</p>
             <details class="case mt-1">
               <summary>Read case study <span aria-hidden="true">&rarr;</span></summary>
               <dl>
                 <dt>The problem</dt>
-                <dd>Most bus stop signs depend on small printed text, which leaves out riders with low vision.</dd>
+                <dd>Buses, stops and signs are designed around fully sighted riders. Entrances, steps, railings and seating are hard to find without visual cues, and audio announcements are often hard to hear and understand.</dd>
+                <dt>The aim</dt>
+                <dd>Study Southern Ontario's public bus system and design a system or device that improves navigation and the overall experience for people with visual impairments.</dd>
                 <dt>My role</dt>
-                <dd>Group project for UX201 Maker Lab (critical making). Our team chose tactile and high-contrast bus stop information as our focus.</dd>
-                <dt>Approach</dt>
-                <dd>Explore how bold colour contrast, large type and touch (braille and raised shapes) can work together on one sign.</dd>
-                <dt>Status</dt>
-                <dd>In progress. Prototype photos and findings coming soon.</dd>
+                <dd>One of three designers in Group 1 for UX201 Maker Lab (December 2026).</dd>
+                <dt>Research</dt>
+                <dd>We drew on our own experience riding transit, looked at other maker projects, read about current navigation tools, and spoke with family and friends who are visually impaired.</dd>
+                <dt>Process</dt>
+                <dd>We sketched a range of ideas, from tactile floor markings to a phone app with haptic feedback, then narrowed in on a wearable. Rapid and low-fidelity prototypes in paper and cardboard, built around an Arduino board, tested comfort for long-term wear and how easy it would be to produce.</dd>
+                <dt>The concept</dt>
+                <dd>A device that straps to the wrist and is easy to put on. A camera and lidar sensor detect distance and read written text, and an electrotactile display produces braille on the fingertip. We kept it simple and open source so it's easy to make. Version A is a cardboard housing on a wrist strap. Version B is a soft crocheted version.</dd>
+                <dt>Next steps</dt>
+                <dd>Text-to-speech through Bluetooth headphones, a phone app that saves what was read so it can be replayed in braille later, a smaller controller, and other ways to carry it.</dd>
               </dl>
+              <p class="mt-5 text-sm font-semibold">Sketches</p>
+              <ul class="mt-2 grid grid-cols-3 gap-2">
+                <li><img src="assets/img/bus-sketch-tactile.jpg" alt="Sketch of anti-slip tactile stickers with direction, seat and exit shapes" class="aspect-square w-full rounded-md object-cover" width="600" height="600" loading="lazy"></li>
+                <li><img src="assets/img/bus-sketch-app.jpg" alt="Sketch of a GPS phone app that gives riders audio or haptic feedback" class="aspect-square w-full rounded-md object-cover" width="600" height="600" loading="lazy"></li>
+                <li><img src="assets/img/bus-sketch-wrist.jpg" alt="Sketch of the wrist device with a cable running to a fingertip cap" class="aspect-square w-full rounded-md object-cover" width="600" height="600" loading="lazy"></li>
+              </ul>
+              <p class="mt-5 text-sm font-semibold">Prototypes</p>
+              <ul class="mt-2 grid grid-cols-3 gap-2">
+                <li><img src="assets/img/bus-rapid-arduino.jpg" alt="Rapid prototype: an Arduino board inside an open cardboard housing" class="aspect-square w-full rounded-md object-cover" width="600" height="600" loading="lazy"></li>
+                <li><img src="assets/img/bus-version-a.jpg" alt="Version A: cardboard housing with sensor openings on a wrist strap, wired to a fingertip cap" class="aspect-square w-full rounded-md object-cover" width="600" height="600" loading="lazy"></li>
+                <li><img src="assets/img/bus-version-a-top.jpg" alt="Version A seen from above, with the slot for the board and the fingertip cap" class="aspect-square w-full rounded-md object-cover" width="600" height="600" loading="lazy"></li>
+                <li><img src="assets/img/bus-version-b.jpg" alt="Version B: a yellow crocheted sleeve with a blue button and a crocheted fingertip cap" class="aspect-square w-full rounded-md object-cover" width="600" height="600" loading="lazy"></li>
+                <li><img src="assets/img/bus-version-b-side.jpg" alt="Version B from another angle, showing the ties that hold it on the wrist" class="aspect-square w-full rounded-md object-cover" width="600" height="600" loading="lazy"></li>
+              </ul>
             </details>
           </div>
         </article>
